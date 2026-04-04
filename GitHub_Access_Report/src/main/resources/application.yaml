@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: GitHub_Access_Report
+
+github:
+  base-url: https://api.github.com
+  org: repo-access-insights
+  token: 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
+
+logging:
+  level:
+    root: INFO
+    org.springframework.web: INFO
+    org.springframework.web.reactive.function.client: DEBUG
