@@ -181,9 +181,9 @@ Benefits:
    - Seperation of concerns
    - Industry- standard structure
 
-Future Enhancements
+# Future Enhancements
 
-Possible improvements:
+# Possible improvements:
 
   - Add caching support
   - Export report as CSV / Excel
