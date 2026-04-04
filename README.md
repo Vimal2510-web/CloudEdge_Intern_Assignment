@@ -183,7 +183,7 @@ Benefits:
 
 # Future Enhancements
 
-# Possible improvements:
+Possible improvements:
 
   - Add caching support
   - Export report as CSV / Excel
